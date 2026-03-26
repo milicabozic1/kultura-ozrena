@@ -1,0 +1,85 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap');
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: white; /* Osnovna bijela */
+}
+
+
+:root {
+    --primarna: #2d5a27; /* Šumska zelena */
+    --sekundarna: #8b4513; /* Zemljana braon */
+    --akcentna: #555555; /* Tamno siva */
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--primarna);
+    margin-bottom: 20px;
+}
+
+
+nav {
+    background-color: var(--primarna);
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+nav ul li a:hover {
+    color: #d4d4d4;
+    text-decoration: underline;
+}
+
+
+.container {
+    width: 80%;
+    margin: 40px auto; 
+}
+
+article {
+    margin-bottom: 50px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+img {
+    max-width: 30%;
+    height: auto;
+    margin: 15px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
